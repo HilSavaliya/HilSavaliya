@@ -1,37 +1,30 @@
-# Hi, I'm Hil Savaliya
+# Hil Savaliya
 
-Third-year B.Tech student in Artificial Intelligence & Machine Learning at Bhagwan Mahavir University, Surat, India.
+**B.Tech Artificial Intelligence & Machine Learning student** · Surat, India  
+Seeking remote internships in **Python development, data processing and applied machine learning**.
 
-I'm learning Python, machine learning and practical software development through hands-on, AI-assisted projects. I'm interested in useful tools for everyday problems, especially automation, document processing and data-driven applications.
+[LinkedIn](https://www.linkedin.com/in/hil-savaliya-537531383) · [Email](mailto:savaliyahil19@gmail.com)
 
-## Selected projects
+## Selected work
 
-| Project | What it does |
-| --- | --- |
-| [Receipt Reader](https://github.com/HilSavaliya/receipt-reader) | Extracts the total from receipt images using OCR and candidate ranking. |
-| [Diamond Fair Price](https://github.com/HilSavaliya/diamond-fair-price) | Estimates diamond prices from their characteristics and compares them with quoted prices. |
-| [Churn Call List](https://github.com/HilSavaliya/churn-call-list) | Prioritizes telecom customers for retention outreach using churn predictions. |
-| [Resume Matcher](https://github.com/HilSavaliya/resume-matcher) | Explores NLP-based classification of resume text across ten technical roles. |
+| Project | Approach | Reproducible result |
+|---|---|---|
+| [Diamond Fair Price](https://github.com/HilSavaliya/diamond-fair-price) | Python, gradient boosting, prediction intervals | $259.90 MAE; 4.54% median percentage error on 10,784 held-out diamonds |
+| [Receipt Reader](https://github.com/HilSavaliya/receipt-reader) | OCR, feature engineering, candidate ranking | 93.4% total-selection accuracy on 625 labelled receipts using supplied text; 7 tests |
+| [Churn Call List](https://github.com/HilSavaliya/churn-call-list) | Logistic regression, risk ranking, CSV reporting | 531 observed leavers among 704 selected calls, versus 381 for a simple rule |
+| [Resume Matcher](https://github.com/HilSavaliya/resume-matcher) | TF-IDF, multi-label classification, skill keywords | End-to-end synthetic demo covering ten technical roles; 5 tests |
 
-These are learning projects developed with AI assistance. Their repositories document the approaches, evaluation results and limitations.
+These are AI-assisted learning projects. The repositories include code, setup instructions, synthetic examples, tests and experimental limitations. The results are dataset evaluations, not production or business outcomes.
 
-## Try the projects
+## Technical focus
 
-Each repository includes run instructions, limitations and a verified example. Some examples use fictional data rather than real personal records.
+- **Python and data:** pandas, NumPy, CSV processing and data cleaning
+- **Machine learning:** scikit-learn, supervised learning, model evaluation, feature engineering
+- **Engineering fundamentals:** SQL and relational databases, Git, Linux, software testing (continuing to learn)
 
-- [Receipt Reader – training and synthetic OCR example](https://github.com/HilSavaliya/receipt-reader#current-reproducible-training)
-- [Diamond Fair Price – locally verified price estimate](https://github.com/HilSavaliya/diamond-fair-price#verified-local-example)
-- [Churn Call List – fictional customer ranking example](https://github.com/HilSavaliya/churn-call-list#verified-example-fictional-customers)
-- [Resume Matcher – synthetic end-to-end smoke test](https://github.com/HilSavaliya/resume-matcher#verified-synthetic-smoke-test)
+## Education
 
-## Currently learning
+- B.Tech in Artificial Intelligence & Machine Learning, Bhagwan Mahavir University (2025–present)
+- Diploma in Computer Engineering (completed)
 
-- Python, pandas and scikit-learn
-- APIs, Git and Linux
-- Testing, debugging and deploying small applications
-
-## Open to opportunities
-
-Remote internships and part-time freelance projects in Python, automation, data processing and software development.
-
-[LinkedIn](https://www.linkedin.com/in/hil-savaliya-537531383)
+Open to remote internships and small, practical freelance projects.
