@@ -15,6 +15,15 @@ I'm learning Python, machine learning and practical software development through
 
 These are learning projects developed with AI assistance. Their repositories document the approaches, evaluation results and limitations.
 
+## Try the projects
+
+Each repository includes run instructions, limitations and a verified example. Some examples use fictional data rather than real personal records.
+
+- [Receipt Reader – training and synthetic OCR example](https://github.com/HilSavaliya/receipt-reader#current-reproducible-training)
+- [Diamond Fair Price – locally verified price estimate](https://github.com/HilSavaliya/diamond-fair-price#verified-local-example)
+- [Churn Call List – fictional customer ranking example](https://github.com/HilSavaliya/churn-call-list#verified-example-fictional-customers)
+- [Resume Matcher – synthetic end-to-end smoke test](https://github.com/HilSavaliya/resume-matcher#verified-synthetic-smoke-test)
+
 ## Currently learning
 
 - Python, pandas and scikit-learn
