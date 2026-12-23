@@ -11,6 +11,7 @@ I'm learning Python, machine learning and practical software development through
 | [Receipt Reader](https://github.com/HilSavaliya/receipt-reader) | Extracts the total from receipt images using OCR and candidate ranking. |
 | [Diamond Fair Price](https://github.com/HilSavaliya/diamond-fair-price) | Estimates diamond prices from their characteristics and compares them with quoted prices. |
 | [Churn Call List](https://github.com/HilSavaliya/churn-call-list) | Prioritizes telecom customers for retention outreach using churn predictions. |
+| [Resume Matcher](https://github.com/HilSavaliya/resume-matcher) | Explores NLP-based classification of resume text across ten technical roles. |
 
 These are learning projects developed with AI assistance. Their repositories document the approaches, evaluation results and limitations.
 
