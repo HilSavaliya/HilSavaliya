@@ -1,16 +1,27 @@
-Third-year B.Tech AI & ML student at Bhagwan Mahavir University, Surat.
-I learn by building small projects that answer one practical question properly,
-and I write down where they fall short.
+# Hi, I'm Hil Savaliya
 
-**Projects**
+Third-year B.Tech student in Artificial Intelligence & Machine Learning at Bhagwan Mahavir University, Surat, India.
 
-- [receipt-reader](https://github.com/HilSavaliya/receipt-reader): finds the total on a receipt photo.
-  Scores every amount on the page instead of trusting the word TOTAL: 92.7% right vs 66.6% for that rule.
-- [churn-call-list](https://github.com/HilSavaliya/churn-call-list): picks which customers a telecom should call
-  before they leave, with a reason for each. Reaches 531 leavers with 704 calls, vs 381 by a simple rule.
-- [diamond-fair-price](https://github.com/HilSavaliya/diamond-fair-price): tells you if a diamond quote is fair.
-  4.6% median error, with a price range calibrated to be right 80% of the time.
+I'm learning Python, machine learning and practical software development through hands-on, AI-assisted projects. I'm interested in useful tools for everyday problems, especially automation, document processing and data-driven applications.
 
-**Tools I use:** Python, scikit-learn, pandas, Git, Linux.
+## Selected projects
 
-Open to internships and small freelance projects.
+| Project | What it does |
+| --- | --- |
+| [Receipt Reader](https://github.com/HilSavaliya/receipt-reader) | Extracts the total from receipt images using OCR and candidate ranking. |
+| [Diamond Fair Price](https://github.com/HilSavaliya/diamond-fair-price) | Estimates diamond prices from their characteristics and compares them with quoted prices. |
+| [Churn Call List](https://github.com/HilSavaliya/churn-call-list) | Prioritizes telecom customers for retention outreach using churn predictions. |
+
+These are learning projects developed with AI assistance. Their repositories document the approaches, evaluation results and limitations.
+
+## Currently learning
+
+- Python, pandas and scikit-learn
+- APIs, Git and Linux
+- Testing, debugging and deploying small applications
+
+## Open to opportunities
+
+Remote internships and part-time freelance projects in Python, automation, data processing and software development.
+
+[LinkedIn](https://www.linkedin.com/in/hil-savaliya-537531383)
